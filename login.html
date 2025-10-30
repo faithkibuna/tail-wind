@@ -8,20 +8,23 @@
   </head>
   <body>
     <main>
-    <nav>
-      <ul>
-        <img src="images/logo (3).png" class="logo" alt="logo" width="50" height="50"/> 
-        <li>
-          <a href="dashboard.html " class="text-blue-600 font-medium hover:underline justify-end gap-px-20"> dashboard</a>
+    <nav class="bg-gray-100 shadow-md p-4 flex justify-end">
+        <ul class="flex space-*-6 list-none ml-4 gap-4">
+          <a href="dashboard.html " class="text-blue-600 font-medium hover:underline justify-end "> dashboard</a>
         </li>
         <li>
-          <a href="regester.html "class="text-blue-600 font-medium hover:underline justify-end  gap-px-20 "> regester </a>
+          <a href="regester.html "class="text-blue-600 font-medium hover:underline justify-end            gap-px-20 "> regester </a>
         </li>
       </ul>
     </nav>
     <h1>Login To charity mind</h1>
-    
+     <div class="flex items-center justify-center min-h-screen border-gray-400 bg-purple-100">
     <form>
+      <div>
+        <label for="full name" class="block font-medium "> full name</label>
+        <input type="text" placeholder="faith wambui wanjiku" reguired class="w-full border border-gray-300 rounded-1g px-5" />
+      
+      </div>
       <div>
         <label for="username" class="block font-medium">Username:</label>
         <input type="text" placeholder="faith" reguired  class="w-full border border-gray-300 rounded-1g px-5" />
@@ -29,20 +32,20 @@
       <div>
         <label for="password" class="block font-medium">Password:</label>
         <input type="password" placeholder="**********" required class="w-full border border-gray-300 rounded-1g px-5" />
-      </div>/>
       </div>
       <div>
-        <input type="checkbox" id="remember-me" name="remember-me"class="w-full border border-gray-300 rounded-1g px-5" /> />
-        <label for="remember-me" class="block font-medium"> Remember Me </label>
+        
+        <label for="remember-me" class=" font-medium"> Remember Me </label>
+        <input type="checkbox" id="remember-me" name="remember-me"class="w-full border border-gray-300 rounded-1g px-5" />
       </div>
-    
-      <button type="submit" class="button">Login</button>
+    <div>
+      <button type="submit" class="w-full bg-blue-300 text-xl">Login</button>
       </div>
       <p>
-        Don't have an account regester?
+        Don't have an account regester?</p>
         <div >
-        <button type="submit" class="button">
-      </p> <a href="regester.html"> regester</a>
+        <button type="submit" class="w-full bg-blue-500 bold text-xl">
+       <a href="regester.html"> regester</a>
         </button>
       </div>
         </form>
